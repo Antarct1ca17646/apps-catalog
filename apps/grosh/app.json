@@ -11,5 +11,11 @@
     "support": "https://t.me/GroshApp"
   },
   "icon": "icon.png",
-  "screenshots": []
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/2-entry.png",
+    "screenshots/3-report.png",
+    "screenshots/4-together.png",
+    "screenshots/5-progress.png"
+  ]
 }
